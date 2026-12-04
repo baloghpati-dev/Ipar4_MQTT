@@ -1,0 +1,19 @@
+Mutato,Ertek
+Mintak szama,1225.0
+Normal mintak,925.0
+Hibas mintak,300.0
+Normal atlaghomerseklet (C),64.91121081081081
+Hibas atlaghomerseklet (C),90.00450000000001
+Meresi zaj atlaga (C),-0.06594285714285715
+Meresi zaj szorasa (C),2.005328835518527
+Atlagos kesleltetes (ms),1.0322111836734695
+Minimalis kesleltetes (ms),0.3099
+Maximalis kesleltetes (ms),59.5062
+Kesleltetes szorasa (ms),1.9715401387137579
+Kesleltetes P95 (ms),2.1046599999999995
+Kesleltetes P99 (ms),5.412923999999998
+Atlagos reakcioido (ms),0.051284081632653064
+Maximalis reakcioido (ms),4.6608
+100 ms alatti mintak (%),100.0
+Hianyzo mintak,0.0
+Ismetlodo mintak,0.0
